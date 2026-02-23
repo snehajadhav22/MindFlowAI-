@@ -1,0 +1,19 @@
+{
+  "name": "mindflow-ai",
+  "version": "1.0.0",
+  "description": "AI-Based Personal Productivity Risk & Smart Work Decision System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ai", "productivity", "burnout", "prediction", "wellness"],
+  "author": "MindFlow AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1"
+  }
+}
